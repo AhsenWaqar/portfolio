@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Ahsan Waqar - Portfolio. BS IT Student at Bahria University, Full Stack Web Developer and Cybersecurity Enthusiast.">
+    <meta name="keywords" content="Muhammad Ahsan Waqar, Ahsan Waqar, Bahria University, Portfolio, IT Student, Web Developer, React JS, Python, FAST API, Cybersecurity, Network Engineering, Islamabad">
+    <meta name="author" content="Muhammad Ahsan Waqar">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%238b5cf6%22 font-family=%22Poppins%22 font-weight=%22bold%22>AW</text></svg>">
+    
+    <title>Muhammad Ahsan Waqar | Interactive Portfolio</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Devicon Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    
+    <!-- AOS (Animate on Scroll) CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">AHSAN<span>.DEV</span></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- ==========================================
+       HEADER & NAVBAR
+       ========================================== -->
+    <header class="navbar">
+        <div class="nav-logo">
+            <a href="#home">AHSAN<span>.DEV</span></a>
+        </div>
+        
+        <nav class="nav-menu">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home" class="active">Home</a></li>
+                <li class="nav-item"><a href="#about">About</a></li>
+                <li class="nav-item"><a href="#skills">Skills</a></li>
+                <li class="nav-item"><a href="#services">Services</a></li>
+                <li class="nav-item"><a href="#resume">Resume</a></li>
+                <li class="nav-item"><a href="#projects">Projects</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <div class="nav-actions">
+            <button class="theme-toggle-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-solid fa-sun"></i>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+    <section class="hero-section" id="home">
+        <div id="particles-js"></div>
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right">
+                <div class="hero-status">
+                    <span class="status-dot"></span> Available for Internships & Projects
+                </div>
+                <h2 class="hero-subtitle">Welcome to my space</h2>
+                <h1 class="hero-title">Hi, I'm <span>Ahsan Waqar</span></h1>
+                <div class="hero-typing">
+                    I am a <span class="typing-text"></span>
+                </div>
+                <p class="hero-description">
+                    IT Student at Bahria University Islamabad Campus. I build full stack web solutions and specialize in network engineering, systems security, and automation.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary glow-hover"><i class="fa-solid fa-eye"></i> View Projects</a>
+                    <a href="MyCV.pdf" download="Muhammad_Ahsan_Waqar_CV.pdf" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download CV</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/AhsenWaqar" target="_blank" class="social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/ahsen-waqar-278b8a349?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:ahsenwaqar2002@gmail.com" class="social-link" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://wa.me/923365443687" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper" data-aos="fade-left">
+                <div class="hero-image-box">
+                    <img src="profile.jpg" alt="Muhammad Ahsan Waqar Portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+    <section class="section about-section" id="about">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">My <span>Journey & Vision</span></h2>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-text" data-aos="fade-right">
+                <h3>Aspiring IT & Cybersecurity Professional</h3>
+                <p>
+                    I am currently pursuing a Bachelor of Science in Information Technology at Bahria University, Islamabad Campus. Throughout my academic journey, I have cultivated a deep passion for web development, system architecture, and cybersecurity.
+                </p>
+                <p>
+                    My career objective is to secure a responsible opportunity to fully utilize my practical training and technical skills, while making a significant, positive contribution to the success of an organization. I thrive in troubleshooting complex issues and building applications that scale.
+                </p>
+                
+                <div class="about-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-val">Islamabad, Pakistan</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Email</span>
+                        <span class="detail-val">ahsenwaqar2002@gmail.com</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Education</span>
+                        <span class="detail-val">BS IT, Bahria University</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Mobile</span>
+                        <span class="detail-val">+92 336 5443687</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-stats-wrapper" data-aos="fade-left">
+                <div class="about-stats">
+                    <div class="stat-card glass-panel">
+                        <div class="stat-number" data-target="8">0+</div>
+                        <div class="stat-title">Completed Projects</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-number" data-target="2">0+</div>
+                        <div class="stat-title">Internships Finished</div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-number" data-target="10">0+</div>
+                        <div class="stat-title">Technologies Mastered</div>
+                    </div>
+                </div>
+                
+                <!-- Journey timeline elements or skills metrics -->
+                <div class="glass-panel" style="padding: 30px; margin-top: 30px;">
+                    <h4 style="margin-bottom: 15px; font-weight: 600;"><i class="fa-solid fa-rocket" style="color: var(--cyan-color); margin-right: 10px;"></i> Career Goals</h4>
+                    <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.7;">
+                        Currently focused on deep diving into Advanced AI integrations, React Native for cross-platform mobile systems, and cybersecurity research to establish solid defensive coding workflows.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SKILLS SECTION
+       ========================================== -->
+    <section class="section skills-section" id="skills">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Tech Stack</span>
+            <h2 class="section-title">My <span>Technical Arsenal</span></h2>
+        </div>
+        
+        <div class="skills-tabs" data-aos="fade-up">
+            <button class="skills-tab-btn active" data-skill-type="all">All Skills</button>
+            <button class="skills-tab-btn" data-skill-type="programming">Programming & DB</button>
+            <button class="skills-tab-btn" data-skill-type="cybersec">Cybersecurity</button>
+            <button class="skills-tab-btn" data-skill-type="network">Networking & Sys</button>
+        </div>
+        
+        <div class="skills-grid" data-aos="fade-up">
+            <!-- Programming Skills -->
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-cplusplus-plain"></i>
+                <span>C / C++</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-java-plain-wordmark"></i>
+                <span>Java</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-python-plain"></i>
+                <span>Python</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-postgresql-plain"></i>
+                <span>Postgres SQL</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-html5-plain"></i>
+                <span>HTML / CSS</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-javascript-plain"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-react-original"></i>
+                <span>React JS</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="programming">
+                <i class="devicon-fastapi-plain"></i>
+                <span>FastAPI</span>
+            </div>
+            
+            <!-- Cybersecurity Skills -->
+            <div class="skill-card glass-panel" data-skill-type="cybersec">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Cybersecurity</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="cybersec">
+                <i class="fa-solid fa-spider"></i>
+                <span>Malware Dev</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="cybersec">
+                <i class="devicon-linux-plain"></i>
+                <span>Kali Linux</span>
+            </div>
+            
+            <!-- Networking Skills -->
+            <div class="skill-card glass-panel" data-skill-type="network">
+                <i class="fa-solid fa-network-wired"></i>
+                <span>Networking</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="network">
+                <i class="fa-solid fa-server"></i>
+                <span>Sys Admin</span>
+            </div>
+            <div class="skill-card glass-panel" data-skill-type="network">
+                <i class="fa-solid fa-circle-nodes"></i>
+                <span>Data Comm</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+    <section class="section services-section" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Expertise</span>
+            <h2 class="section-title">What I <span>Can Do</span></h2>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon-box"><i class="fa-solid fa-code"></i></div>
+                <h3>Frontend Development</h3>
+                <p>Building gorgeous, highly-interactive, responsive, and performance-optimized single-page applications using modern architectures.</p>
+            </div>
+            <div class="service-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon-box"><i class="fa-solid fa-terminal"></i></div>
+                <h3>Backend & API integration</h3>
+                <p>Creating robust, scalable REST APIs using Python FastAPI and managing robust databases with PostgreSQL and SQL Plus.</p>
+            </div>
+            <div class="service-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon-box"><i class="fa-solid fa-bug-slash"></i></div>
+                <h3>Security Assessments</h3>
+                <p>Evaluating networks, analyzing binaries, understanding vulnerabilities, and working within Kali Linux to secure host environments.</p>
+            </div>
+            <div class="service-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon-box"><i class="fa-solid fa-network-wired"></i></div>
+                <h3>Network Configuration</h3>
+                <p>Designing LAN architectures, implementing routing protocols, and managing system networks and domain configurations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       RESUME & TIMELINE SECTION
+       ========================================== -->
+    <section class="section resume-section" id="resume">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Academic & Career</span>
+            <h2 class="section-title">Work & <span>Education Timeline</span></h2>
+        </div>
+        
+        <div class="resume-container">
+            <!-- Education timeline -->
+            <div class="timeline-column" data-aos="fade-right">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                <div class="timeline-list">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2022 - Present</span>
+                        <h4 class="timeline-title">BS Information Technology</h4>
+                        <p class="timeline-institution">Bahria University Islamabad Campus, Islamabad</p>
+                        <p class="timeline-desc">Acquiring foundational and advanced coursework in software development, databases, networking architectures, and cybersecurity. Active participation in technical semester labs.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h4 class="timeline-title">HSSC (Pre-Engineering)</h4>
+                        <p class="timeline-institution">Islamabad Model College for Boys G-6/3 ICB, Islamabad</p>
+                        <p class="timeline-desc">Successfully completed Intermediate board examinations with score: <strong>767 / 1100</strong>.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2018 - 2020</span>
+                        <h4 class="timeline-title">SSC (Science)</h4>
+                        <p class="timeline-institution">Islamabad Model College for Boys G-6/3 ICB, Islamabad</p>
+                        <p class="timeline-desc">Completed Matriculation board examinations with score: <strong>769 / 1050</strong>.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Experience timeline -->
+            <div class="timeline-column" data-aos="fade-left">
+                <h3><i class="fa-solid fa-briefcase"></i> Internships</h3>
+                <div class="timeline-list">
+                    <div class="timeline-item">
+                        <span class="timeline-date">Jul 2025 - Sep 2025</span>
+                        <h4 class="timeline-title">Web Development Intern</h4>
+                        <p class="timeline-institution">Global ITEK</p>
+                        <div class="timeline-desc">
+                            <ul>
+                                <li>Developed UI features in React JS.</li>
+                                <li>Created REST endpoints and APIs using Python (FastAPI).</li>
+                                <li>Managed PostgreSQL database schemas and complex queries.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">Internship Period</span>
+                        <h4 class="timeline-title">Network Engineer Intern</h4>
+                        <p class="timeline-institution">Pakistan Broadcasting Corporation (Radio Pakistan Islamabad)</p>
+                        <div class="timeline-desc">
+                            <ul>
+                                <li>Participated in administration of local station networking nodes.</li>
+                                <li>Learned routing, patching, and hardware troubleshooting.</li>
+                                <li>Supported server setups and overall station transmission lines.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       PROJECTS SECTION
+       ========================================== -->
+    <section class="section projects-section" id="projects">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">My Work</span>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+        </div>
+        
+        <div class="projects-filter" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="ai">AI Solutions</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="security">Security Research</button>
+            <button class="filter-btn" data-filter="systems">Systems & C++</button>
+        </div>
+        
+        <div class="projects-grid" data-aos="fade-up">
+            <!-- Final Year Project -->
+            <div class="project-card glass-panel" data-category="ai">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="AI Learning Platform Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/PakLingo-App" target="_blank" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Final Year Project (AI)</span>
+                    <h3 class="project-title">AI Powered Personalized Learning</h3>
+                    <p class="project-desc">An adaptive teaching application for English language study utilizing confidence checks and intelligent personalized paths based on student performance.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Adaptive AI</span>
+                        <span class="project-tag">Confidence Checks</span>
+                        <span class="project-tag">Python</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/PakLingo-App" target="_blank" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Book Catalogue -->
+            <div class="project-card glass-panel" data-category="web">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Book Catalogue App Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/Book-Catalogue-App" target="_blank" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Web Development</span>
+                    <h3 class="project-title">Book Catalogue System</h3>
+                    <p class="project-desc">A full-featured digital book library catalog allowing administrators and guests to filter, sort, search, and update collections dynamically.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML / CSS</span>
+                        <span class="project-tag">NodeJS</span>
+                        <span class="project-tag">Express</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/Book-Catalogue-App" target="_blank" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz App -->
+            <div class="project-card glass-panel" data-category="web">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Web Quiz App Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/Quiz-App_Web" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Web Development</span>
+                    <h3 class="project-title">Interactive Web Quiz App</h3>
+                    <p class="project-desc">A responsive, database-driven PHP quiz platform enabling users to test their knowledge, submit responses, and view real-time score summaries.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">PHP</span>
+                        <span class="project-tag">SQL</span>
+                        <span class="project-tag">Web Dev</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/Quiz-App_Web" target="_blank" rel="noopener noreferrer" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- To-Do List -->
+            <div class="project-card glass-panel" data-category="web">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="To-Do List Tracker Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/To-Do-List" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Web Development</span>
+                    <h3 class="project-title">Responsive To-Do Tracker</h3>
+                    <p class="project-desc">A clean, modern task management application featuring dynamic task creation, status updates, local persistence, and custom category grouping.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML5</span>
+                        <span class="project-tag">CSS3</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/To-Do-List" target="_blank" rel="noopener noreferrer" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disaster management system -->
+            <div class="project-card glass-panel" data-category="systems">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Disaster Management App Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/Disaster-Management-System" target="_blank" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Semester Project (Systems)</span>
+                    <h3 class="project-title">Disaster Management System</h3>
+                    <p class="project-desc">A low-level terminal and console application built to coordinate relief distribution, tracking rescue team availability, and managing resource allocations.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                        <span class="project-tag">Data Structures</span>
+                        <span class="project-tag">Console App</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/Disaster-Management-System" target="_blank" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Replicator Virus -->
+            <div class="project-card glass-panel" data-category="security">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1544256718-3bcf237f3974?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="File replication script Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/File-Replicator-Virus-" target="_blank" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Cybersecurity Research</span>
+                    <h3 class="project-title">File Replicator Simulation</h3>
+                    <p class="project-desc">Academic simulation modeling file proliferation, designed to study detection rates and understand antivirus behavior against replica loops.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Malware Analysis</span>
+                        <span class="project-tag">Research</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/File-Replicator-Virus-" target="_blank" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Code Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trojan Horse -->
+            <div class="project-card glass-panel" data-category="security">
+                <div class="project-img-box">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Trojan wrapping Banner">
+                    <div class="project-overlay">
+                        <a href="https://github.com/AhsenWaqar/Trojan-Horse-File-Replicator-" target="_blank" class="project-link-btn" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Cybersecurity Lab</span>
+                    <h3 class="project-title">Elite Wrap Trojan Packaging</h3>
+                    <p class="project-desc">Practical experiment on file binding using Elite Wrap, showcasing methods malicious actors use to conceal scripts inside harmless executables.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Elite Wrap</span>
+                        <span class="project-tag">File Binding</span>
+                        <span class="project-tag">Cyber Defense</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/AhsenWaqar/Trojan-Horse-File-Replicator-" target="_blank" class="project-btn primary"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="#" class="project-btn"><i class="fa-solid fa-circle-play"></i> Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       TESTIMONIALS SECTION
+       ========================================== -->
+    <section class="section testimonials-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Reviews</span>
+            <h2 class="section-title">What People <span>Say</span></h2>
+        </div>
+        
+        <div class="testimonials-slider glass-panel" data-aos="fade-up">
+            <div class="testimonial-track">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide">
+                    <p class="testimonial-content">
+                        Muhammad Ahsan Waqar demonstrated excellent focus and web development skills during his internship at Global ITEK. His contribution to ReactJS features and REST APIs using FastAPI was crucial for our project releases.
+                    </p>
+                    <div class="testimonial-client">
+                        <div class="testimonial-client-avatar">IM</div>
+                        <h4>IT Lead Developer</h4>
+                        <span>Global ITEK Internship Advisor</span>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <p class="testimonial-content">
+                        Ahsan proved highly capable in networking infrastructures. His engagement with local networking routing layouts and systems maintenance at PBC was impressive and shows a high level of problem solving.
+                    </p>
+                    <div class="testimonial-client">
+                        <div class="testimonial-client-avatar">SN</div>
+                        <h4>Senior Systems Administrator</h4>
+                        <span>Radio Pakistan Network Lab</span>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="testimonial-slide">
+                    <p class="testimonial-content">
+                        A dedicated IT student who consistently puts technical rigor into his semester tasks. His projects, particularly the AI learning platform and file structures study, show exceptional research capability.
+                    </p>
+                    <div class="testimonial-client">
+                        <div class="testimonial-client-avatar">BU</div>
+                        <h4>Department Coordinator</h4>
+                        <span>Bahria University IT Faculty</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-nav">
+                <span class="testimonial-dot active"></span>
+                <span class="testimonial-dot"></span>
+                <span class="testimonial-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+    <section class="section contact-section" id="contact">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's Connect <span>Together</span></h2>
+        </div>
+        
+        <div class="contact-container">
+            <div class="contact-info-cards" data-aos="fade-right">
+                <div class="contact-info-card glass-panel">
+                    <div class="contact-info-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Call/WhatsApp</h4>
+                        <p>Direct mobile access</p>
+                        <a href="tel:+923365443687">+92 336 5443687</a>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card glass-panel">
+                    <div class="contact-info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="contact-info-text">
+                        <h4>LinkedIn Connection</h4>
+                        <p>Professional networking</p>
+                        <a href="https://www.linkedin.com/in/ahsen-waqar-278b8a349?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">Connect on LinkedIn</a>
+                    </div>
+                </div>
+                
+                <div class="contact-info-card glass-panel">
+                    <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Base Location</h4>
+                        <p>Islamabad Capital Territory</p>
+                        <a href="https://maps.google.com/?q=Islamabad" target="_blank">Islamabad, Pakistan</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-panel glass-panel" data-aos="fade-left">
+                <form id="portfolioContactForm">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="senderName">Your Name</label>
+                            <input type="text" id="senderName" name="user_name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderEmail">Your Email</label>
+                            <input type="email" id="senderEmail" name="user_email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="senderMessage">Message Details</label>
+                        <textarea id="senderMessage" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary glow-hover" style="width: 100%;"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                    
+                    <div class="form-status-msg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">AHSAN<span>.DEV</span></div>
+            
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/AhsenWaqar" target="_blank" class="footer-social-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ahsen-waqar-278b8a349?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:ahsenwaqar2002@gmail.com" class="footer-social-link" aria-label="Gmail"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://wa.me/923365443687" target="_blank" class="footer-social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Muhammad Ahsan Waqar. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <!-- ==========================================
+       SCRIPTS & CDNs
+       ========================================== -->
+    
+    <!-- Particles.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+    <!-- AOS (Animate on Scroll) JS CDN -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <!-- EmailJS SDK CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        // Init EmailJS with user key placeholder
+        (function(){
+            if (typeof emailjs !== 'undefined') {
+                emailjs.init("user_YOUR_EMAILJS_PUBLIC_KEY_PLACEHOLDER");
+            }
+        })();
+    </script>
+    
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
